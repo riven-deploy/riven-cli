@@ -1,6 +1,6 @@
 {
   "name": "riven-cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official CLI for Riven Deploy",
   "type": "module",
   "bin": {
