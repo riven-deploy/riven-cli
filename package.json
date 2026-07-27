@@ -1,8 +1,19 @@
 {
   "name": "riven-cli",
-  "version": "0.1.4",
+  "version": "0.1.0",
   "description": "Official CLI for Riven Deploy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riven-deploy/riven-cli"
+  },
   "type": "module",
+  "keywords": [
+    "riven",
+    "deploy",
+    "cli",
+    "paas"
+  ],
+  "author": "Riven",
   "bin": {
     "riven": "dist/server.js"
   },
