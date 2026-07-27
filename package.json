@@ -1,6 +1,6 @@
 {
   "name": "riven-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official CLI for Riven Deploy",
   "repository": {
     "type": "git",
