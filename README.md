@@ -9,7 +9,7 @@ Deploy, manage, and monitor your services directly from the terminal.
 ### Using npm
 
 ```bash
-npm install -g riven-cli
+npm i -g @riven-deploy/cli
 ```
 
 Verify the installation:
