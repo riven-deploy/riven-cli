@@ -4,7 +4,7 @@
   "description": "Official CLI for Riven Deploy",
   "repository": {
     "type": "git",
-    "url": "https://github.com/riven-deploy/riven-cli"
+    "url": "git+https://github.com/riven-deploy/riven-cli.git"
   },
   "type": "module",
   "keywords": [
